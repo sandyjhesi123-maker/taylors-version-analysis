@@ -4499,3 +4499,503 @@ snapshot_date,scraped_at_utc,spotify_track_id,title,base_title,is_taylors_versio
 2026-12-24,2026-12-25T13:23:53Z,4twNUyTpLMPWokYmCdFDCH,...Ready For It? - Karaoke Version,...ready for it? - karaoke version,False,False,1014325,202
 2026-12-24,2026-12-25T13:23:53Z,2GZNZLMvT3gjCEPd6NNvvQ,Love Story - Instrumental with BGV,love story - instrumental with bgv,False,False,1012366,3044
 2026-12-24,2026-12-25T13:23:53Z,6N6V2v89hS4N9ossON5f9R,Blank Space - Karaoke Version,blank space - karaoke version,False,False,1011720,687
+2026-12-25,2026-12-26T13:17:39Z,1BxfuPKGuaTgP7aM0Bbdwr,Cruel Summer,cruel summer,False,False,3567159798,607137
+2026-12-25,2026-12-26T13:17:39Z,1p80LdxRV74UKvL8gnD7ky,Blank Space,blank space,False,False,2717839707,1017452
+2026-12-25,2026-12-26T13:17:39Z,55n9yjI6qqXh5F2mYvUc2y,I Don’t Wanna Live Forever (Fifty Shades Darker),i don't wanna live forever (fifty shades darker),False,True,2260433127,400021
+2026-12-25,2026-12-26T13:17:39Z,1dGr1c8CrMLDpV6mPbImSI,Lover,lover,False,False,2170330784,453456
+2026-12-25,2026-12-26T13:17:39Z,4R2kfaDFhslZEMJqAFNpdd,cardigan,cardigan,False,False,2150249887,564485
+2026-12-25,2026-12-26T13:17:39Z,0V3wPSX9ygBnCm8psDIegu,Anti-Hero,anti-hero,False,False,2087879669,252844
+2026-12-25,2026-12-26T13:17:39Z,5xTtaWoae3wi06K5WfVUUH,Shake It Off,shake it off,False,False,2072781127,754473
+2026-12-25,2026-12-26T13:17:39Z,4lIxdJw6W3Fg4vUIYCB0S5,Style,style,False,False,1987341527,725059
+2026-12-25,2026-12-26T13:17:39Z,3hUxzQpSfdDqwM3ZTFQY0K,august,august,False,False,1957133092,457975
+2026-12-25,2026-12-26T13:17:39Z,0Gms8M0f1kJxAA2pXuLdtI,The Fate of Ophelia,the fate of ophelia,False,False,1851800886,1481605
+2026-12-25,2026-12-26T13:17:39Z,1R0a2iXumgCiFb7HEZ7gUE,Don’t Blame Me,don't blame me,False,False,1683158517,228982
+2026-12-25,2026-12-26T13:17:39Z,1P17dC1amhFzptugyAO7Il,Look What You Made Me Do,look what you made me do,False,False,1491681975,170464
+2026-12-25,2026-12-26T13:17:39Z,6NFyWDv5CjfwuzoCkw47Xf,Delicate,delicate,False,False,1416742201,247386
+2026-12-25,2026-12-26T13:17:39Z,5enxwA8aAbwZbf5qCHORXi,All Too Well (10 Minute Version) (Taylor's Version) (From The Vault),all too well (10 minute version),True,False,1333632217,422200
+2026-12-25,2026-12-26T13:17:39Z,6YvqWjhGD8mB5QXcbcUKtx,Love Story (Taylor’s Version),love story,True,False,1308009165,519818
+2026-12-25,2026-12-26T13:17:39Z,59HjlYCeBsxdI0fcm3zglw,Wildest Dreams,wildest dreams,False,False,1295381432,369168
+2026-12-25,2026-12-26T13:17:39Z,2OzhQlSqBEmt7hmkYxfT6m,Fortnight (feat. Post Malone),fortnight (feat. post malone),False,False,1288319690,303266
+2026-12-25,2026-12-26T13:17:39Z,6SgBWLgjMQdoVQytBgATGx,Love Story,love story,False,False,1236364280,377879
+2026-12-25,2026-12-26T13:17:39Z,2o2IVjuqRkR9hJxtPjtAP0,I Knew You Were Trouble.,i knew you were trouble.,False,False,1226296684,373301
+2026-12-25,2026-12-26T13:17:39Z,1qrpoAMXodY6895hGKoUpA,You Belong With Me (Taylor’s Version),you belong with me,True,False,1196544008,416871
+2026-12-25,2026-12-26T13:17:39Z,4pvb0WLRcMtbPGmtejJJ6y,exile (feat. Bon Iver),exile (feat. bon iver),False,False,1185836318,428480
+2026-12-25,2026-12-26T13:17:39Z,6RRNNciQGZEXnqk8SQ9yv5,You Need To Calm Down,you need to calm down,False,False,1173945636,103104
+2026-12-25,2026-12-26T13:17:39Z,2gVhfX2Gy1T9kDuS9azrF7,willow,willow,False,False,1141489251,150281
+2026-12-25,2026-12-26T13:17:39Z,5lg33MHs1BoUtJVClw8ZpI,Enchanted,enchanted,False,False,1094549140,339186
+2026-12-25,2026-12-26T13:17:39Z,1K39ty6o1sHwwlZwO6a7wK,Wildest Dreams (Taylor's Version),wildest dreams,True,False,1082776591,186088
+2026-12-25,2026-12-26T13:17:39Z,2yLa0QULdQr0qAIvVwN6B5,...Ready For It?,...ready for it?,False,False,1079398766,159674
+2026-12-25,2026-12-26T13:17:39Z,7KokYm8cMIXCsGVmUvKtqf,Karma,karma,False,False,1064781009,115894
+2026-12-25,2026-12-26T13:17:39Z,3RauEVgRgj1IuWdJ9fDs70,The Man,the man,False,False,1060525866,125628
+2026-12-25,2026-12-26T13:17:39Z,2Rk4JlNc2TPmZe2af99d45,ME! (feat. Brendon Urie of Panic! At The Disco),me! (feat. brendon urie of panic! at the disco),False,False,1007429622,72102
+2026-12-25,2026-12-26T13:17:39Z,0VE4kBnHJUgtMf0dy6DRmW,Getaway Car,getaway car,False,False,978436049,182250
+2026-12-25,2026-12-26T13:17:39Z,1vb2arLM2h2t21XZzMJkzi,Opalite,opalite,False,False,965011076,607214
+2026-12-25,2026-12-26T13:17:39Z,7wbATZinTGleK7zhZJs4Yq,You Belong With Me,you belong with me,False,False,933592359,320558
+2026-12-25,2026-12-26T13:17:39Z,4D7BCuvgdJlYvlX5WlN54t,"You're On Your Own, Kid","you're on your own, kid",False,False,927186667,181782
+2026-12-25,2026-12-26T13:17:39Z,1MgV7FIyNxIG7WzMRJV5HC,my tears ricochet,my tears ricochet,False,False,926586662,260840
+2026-12-25,2026-12-26T13:17:39Z,5jQI2r1RdgtuT8S3iG8zFC,Lavender Haze,lavender haze,False,False,923128077,90332
+2026-12-25,2026-12-26T13:17:39Z,3rWDp9tBPQR9z6U5YyRSK4,Midnight Rain,midnight rain,False,False,899483136,129111
+2026-12-25,2026-12-26T13:17:39Z,4q5YezDOIPcoLr8R81x9qy,I Can Do It With a Broken Heart,i can do it with a broken heart,False,False,889468510,171530
+2026-12-25,2026-12-26T13:17:39Z,4y5bvROuBDPr5fuwXbIBZR,Paper Rings,paper rings,False,False,884361524,135819
+2026-12-25,2026-12-26T13:17:39Z,1gcyHQpBQ1lfXGdhZmWrHP,champagne problems,champagne problems,False,False,876041534,154320
+2026-12-25,2026-12-26T13:17:39Z,7AEAGTc8cReDqcbPoY9gwo,We Are Never Ever Getting Back Together,we are never ever getting back together,False,False,850951147,139927
+2026-12-25,2026-12-26T13:17:39Z,0Jlcvv8IykzHaSmj49uNW8,the 1,the 1,False,False,829487469,131633
+2026-12-25,2026-12-26T13:17:39Z,273dCMFseLcVsoSWx59IoE,Bad Blood,bad blood,False,False,806789772,218990
+2026-12-25,2026-12-26T13:17:39Z,1fzAuUVbzlhZ1lJAx9PtY6,Daylight,daylight,False,False,797040919,270097
+2026-12-25,2026-12-26T13:17:39Z,1ZY1PqizIl78geGM4xWlEA,Gorgeous,gorgeous,False,False,774099970,96114
+2026-12-25,2026-12-26T13:17:39Z,3qoftcUZaUOncvIYjFSPdE,Bejeweled,bejeweled,False,False,750056485,87662
+2026-12-25,2026-12-26T13:17:39Z,6oVxXO5oQ4pTpO8RSnkzvv,Dress,dress,False,False,667538911,254422
+2026-12-25,2026-12-26T13:17:39Z,2NmsngXHeC1GQ9wWrzhOMf,illicit affairs,illicit affairs,False,False,663728094,150979
+2026-12-25,2026-12-26T13:17:39Z,2x0WlnmfG39ZuDmstl9xfX,End Game,end game,False,False,656826623,74615
+2026-12-25,2026-12-26T13:17:39Z,0W0iAC1VGlB82PI6elxFYf,Guilty as Sin?,guilty as sin?,False,False,654912687,266781
+2026-12-25,2026-12-26T13:17:39Z,3eX0NZfLtGzoLUxPNvRfqm,Maroon,maroon,False,False,652326161,108285
+2026-12-25,2026-12-26T13:17:39Z,1GwMQaZz6Au3QLDbjbMdme,Call It What You Want,call it what you want,False,False,635748981,142808
+2026-12-25,2026-12-26T13:17:39Z,22bPsP2jCgbLUvh82U0Z3M,The Way I Loved You (Taylor’s Version),the way i loved you,True,False,632994443,128826
+2026-12-25,2026-12-26T13:17:39Z,7kt9e9LFSpN1zQtYEl19o1,this is me trying,this is me trying,False,False,625435537,135010
+2026-12-25,2026-12-26T13:17:39Z,0ZNU020wNYvgW84iljPkPP,mirrorball,mirrorball,False,False,621296464,114371
+2026-12-25,2026-12-26T13:17:39Z,1Iq8oo9XkmmvCQiGOfORiz,Is It Over Now? (Taylor's Version) (From The Vault),is it over now?,True,False,618829563,94184
+2026-12-25,2026-12-26T13:17:39Z,4svZDCRz4cJoneBpjpx8DJ,I Did Something Bad,i did something bad,False,False,607592829,68522
+2026-12-25,2026-12-26T13:17:39Z,3pHkh7d0lzM2AldUtz2x37,The Archer,the archer,False,False,594965155,116109
+2026-12-25,2026-12-26T13:17:39Z,214nt20w5wOxJnY462klLw,Miss Americana & The Heartbreak Prince,miss americana & the heartbreak prince,False,False,592001405,74650
+2026-12-25,2026-12-26T13:17:39Z,3sW3oSbzsfecv9XoUdGs7h,Enchanted (Taylor's Version),enchanted,True,False,577609847,202056
+2026-12-25,2026-12-26T13:17:39Z,2F3N9tdombb64aW6VtZOdo,Down Bad,down bad,False,False,570950278,109727
+2026-12-25,2026-12-26T13:17:39Z,6VsvKPJ4xjVNKpI8VVZ3SV,invisible string,invisible string,False,False,563737502,91647
+2026-12-25,2026-12-26T13:17:39Z,3zwMVvkBe2qIKDObWgXw4N,right where you left me - bonus track,right where you left me - bonus track,False,False,556923512,198884
+2026-12-25,2026-12-26T13:17:39Z,1wtOxkiel43cVs0Yux5Q4h,Snow On The Beach (feat. Lana Del Rey),snow on the beach (feat. lana del rey),False,False,542718178,84321
+2026-12-25,2026-12-26T13:17:39Z,5l6GqSxplqnZbLg0LTPQeG,Back To December,back to december,False,False,541850570,232604
+2026-12-25,2026-12-26T13:17:39Z,1SymEzIT3H8UZfibCs3TYi,Afterglow,afterglow,False,False,539032868,86286
+2026-12-25,2026-12-26T13:17:39Z,1xwAWUI6Dj0WGC3KiUPN0O,Vigilante Shit,vigilante shit,False,False,532962723,51609
+2026-12-25,2026-12-26T13:17:39Z,6AtZLIzUINvExIUy4QhdjP,I Knew You Were Trouble (Taylor's Version),i knew you were trouble,True,False,526607232,80337
+2026-12-25,2026-12-26T13:17:39Z,5YqltLsjdqFtvqE7Nrysvs,We Are Never Ever Getting Back Together (Taylor's Version),we are never ever getting back together,True,False,510313840,80845
+2026-12-25,2026-12-26T13:17:39Z,17yraMKqmZIKAv3iaGcoLX,All Of The Girls You Loved Before,all of the girls you loved before,False,False,502559242,62051
+2026-12-25,2026-12-26T13:17:39Z,2CYVETnhM9aytqrazYYwrK,Mr. Perfectly Fine (Taylor’s Version) (From The Vault),mr. perfectly fine,True,False,501295931,83171
+2026-12-25,2026-12-26T13:17:39Z,7qGr3rjRhndRIpFUA5f2HJ,Our Song,our song,False,False,498687363,79747
+2026-12-25,2026-12-26T13:17:39Z,77sMIMlNaSURUAXq5coCxE,Fearless (Taylor’s Version),fearless,True,False,495553890,97715
+2026-12-25,2026-12-26T13:17:39Z,2P5gfMtCcKP0CkmgqFMyPg,22,22,False,False,490957283,64793
+2026-12-25,2026-12-26T13:17:39Z,12M5uqx0ZuwkpLp5rJim1a,Cornelia Street,cornelia street,False,False,487096219,92065
+2026-12-25,2026-12-26T13:17:39Z,7FmYn9e7KHMXcxqGSj9LjH,Mastermind,mastermind,False,False,485958800,63280
+2026-12-25,2026-12-26T13:17:39Z,4OAuvHryIVv4kMDNSLuPt6,Red (Taylor's Version),red,True,False,484935015,118450
+2026-12-25,2026-12-26T13:17:39Z,71BqAINEnezjQfxE4VuJfq,"""Slut!"" (Taylor's Version) (From The Vault)","""slut!""",True,False,484758775,107277
+2026-12-25,2026-12-26T13:17:39Z,2Eeur20xVqfUoM3Q7EFPFt,the last great american dynasty,the last great american dynasty,False,False,481478418,51998
+2026-12-25,2026-12-26T13:17:39Z,5kI4eCXXzyuIUXjQra0Cxi,betty,betty,False,False,476302793,54502
+2026-12-25,2026-12-26T13:17:39Z,36t6frENUtCYKuZus6aYDO,Who’s Afraid of Little Old Me?,who's afraid of little old me?,False,False,471698838,99121
+2026-12-25,2026-12-26T13:17:39Z,1hjRhYpWyqDpPahmSlUTlc,Style (Taylor's Version),style,True,False,470445644,156614
+2026-12-25,2026-12-26T13:17:39Z,7Mts0OfPorF4iwOomvfqn1,So High School,so high school,False,False,464866253,165798
+2026-12-25,2026-12-26T13:17:39Z,6lCvK2AR2uOKkVFCVlAzzm,tolerate it,tolerate it,False,False,464478337,78750
+2026-12-25,2026-12-26T13:17:39Z,1LLXZFeAHK9R4xUramtUKw,London Boy,london boy,False,False,462041164,74391
+2026-12-25,2026-12-26T13:17:39Z,5KD6AEm19QnMbfWpfoOHMl,Now That We Don't Talk (Taylor's Version) (From The Vault),now that we don't talk,True,False,458289362,67922
+2026-12-25,2026-12-26T13:17:39Z,3Vevii7qKqrmW8CcyzBHDl,"So Long, London","so long, london",False,False,456536680,86568
+2026-12-25,2026-12-26T13:17:39Z,2XXwLdtuAcE0HSCu61ijAb,My Boy Only Breaks His Favorite Toys,my boy only breaks his favorite toys,False,False,442306445,90640
+2026-12-25,2026-12-26T13:17:39Z,3nsfB1vus2qaloUdcBZvDu,All Too Well (Taylor's Version),all too well,True,False,440504017,180077
+2026-12-25,2026-12-26T13:17:39Z,0A1JLUlkZkp2EFrosoNQi0,Labyrinth,labyrinth,False,False,438821214,123436
+2026-12-25,2026-12-26T13:17:39Z,3yII7UwgLF6K5zW3xad3MP,22 (Taylor's Version),22,True,False,433809759,56375
+2026-12-25,2026-12-26T13:17:39Z,6RSG1dKPV5gEvILwJb4QtS,loml,loml,False,False,433529606,190110
+2026-12-25,2026-12-26T13:17:39Z,43rA71bccXFGD4C8GOpIlN,I Forgot That You Existed,i forgot that you existed,False,False,431907393,35159
+2026-12-25,2026-12-26T13:17:39Z,5oipiGvChU1G6LGUHdLCmo,Elizabeth Taylor,elizabeth taylor,False,False,429772684,164729
+2026-12-25,2026-12-26T13:17:39Z,6KJqZcs9XDgVck7Lg9QOTC,seven,seven,False,False,428196249,53859
+2026-12-25,2026-12-26T13:17:39Z,3CWq0pAKKTWb0K4yiglDc4,You’re Losing Me (From The Vault),you're losing me,False,False,422937546,113509
+2026-12-25,2026-12-26T13:17:39Z,5hQSXkFgbxjZo9uCwd11so,False God,false god,False,False,411129124,104500
+2026-12-25,2026-12-26T13:17:39Z,45wMBGri1PORPjM9PwFfrS,Blank Space (Taylor's Version),blank space,True,False,408243616,139034
+2026-12-25,2026-12-26T13:17:39Z,5og4Qzt92jJzVDkOtSEilb,But Daddy I Love Him,but daddy i love him,False,False,407781974,78877
+2026-12-25,2026-12-26T13:17:39Z,5QVVjX0ZItqlVpEuVCM9Yg,This Love (Taylor’s Version),this love,True,False,406112799,89309
+2026-12-25,2026-12-26T13:17:39Z,2VuqMjgoKaOHNM8HpxtXKx,The Great War,the great war,False,False,401459321,70030
+2026-12-25,2026-12-26T13:17:39Z,7HuBDWi18s4aJM8UFnNheH,King Of My Heart,king of my heart,False,False,395268210,71804
+2026-12-25,2026-12-26T13:17:39Z,2dgFqt3w9xIQRjhPtwNk3D,Death By A Thousand Cuts,death by a thousand cuts,False,False,393514483,47995
+2026-12-25,2026-12-26T13:17:39Z,0wavGRldH0AWyu2zvTz8zb,Sweet Nothing,sweet nothing,False,False,391540949,62461
+2026-12-25,2026-12-26T13:17:39Z,5OndtwLGA9O6XHFcGm2H7r,Out Of The Woods,out of the woods,False,False,386724468,52005
+2026-12-25,2026-12-26T13:17:39Z,4txojlesMFQZGWxwz2EeqB,"Would've, Could've, Should've","would've, could've, should've",False,False,385718123,62612
+2026-12-25,2026-12-26T13:17:39Z,0heeNYlwOGuUSe7TgUD27B,Question...?,question...?,False,False,378501121,40238
+2026-12-25,2026-12-26T13:17:39Z,3Dby3p1m6IOZn2gIIqECgK,gold rush,gold rush,False,False,376944711,49516
+2026-12-25,2026-12-26T13:17:39Z,2v1ivOOsgn64g5OywuH55L,The Smallest Man Who Ever Lived,the smallest man who ever lived,False,False,372596678,90424
+2026-12-25,2026-12-26T13:17:39Z,1UuiRzEKcTOvMg0pRGe9PZ,Father Figure,father figure,False,False,369294869,135848
+2026-12-25,2026-12-26T13:17:39Z,6uwfVkaOM1mcMkFmSn35ix,"no body, no crime (feat. HAIM)","no body, no crime (feat. haim)",False,False,364716503,43231
+2026-12-25,2026-12-26T13:17:39Z,2YWtcWi3a83pdEg3Gif4Pd,I Think He Knows,i think he knows,False,False,361380011,33699
+2026-12-25,2026-12-26T13:17:39Z,5kHMfzgLZP95O9NBy0ku4v,I Can See You (Taylor’s Version) (From The Vault),i can see you,True,False,360906379,41834
+2026-12-25,2026-12-26T13:17:39Z,6sQckd3Z8NPxVVKUnavY1F,‘tis the damn season,‘tis the damn season,False,False,360904240,190580
+2026-12-25,2026-12-26T13:17:39Z,7I7JbDv63ZJJsSi24DyJrz,Dancing With Our Hands Tied,dancing with our hands tied,False,False,359175833,55874
+2026-12-25,2026-12-26T13:17:39Z,3NMrVbIVWT3fPXBj0rNDKG,The Tortured Poets Department,the tortured poets department,False,False,358889987,65240
+2026-12-25,2026-12-26T13:17:39Z,3ZVFcD8Wlw9T9klGqmJf9F,Florida!!! (feat. Florence + The Machine),florida!!! (feat. florence + the machine),False,False,355875368,60422
+2026-12-25,2026-12-26T13:17:39Z,0qAIiGFKLdV1xpNlEhjpq8,New Romantics,new romantics,False,False,346388465,51248
+2026-12-25,2026-12-26T13:17:39Z,5uICWmZTLkpEVbK22PBP6e,marjorie,marjorie,False,False,341467736,62251
+2026-12-25,2026-12-26T13:17:39Z,3i9UVldZOE0aD0JnyfAZZ0,Lover (Remix) [feat. Shawn Mendes],lover (remix) [feat. shawn mendes],False,False,340707490,34177
+2026-12-25,2026-12-26T13:17:39Z,1IRSwAcop6oc61pSISQCNZ,Wi$h Li$t,wi$h li$t,False,False,336926843,153469
+2026-12-25,2026-12-26T13:17:39Z,4mKye6Z1kXuKolzMkJoKFA,Christmas Tree Farm,christmas tree farm,False,False,330661222,3449070
+2026-12-25,2026-12-26T13:17:39Z,78CYukRkSSZ9PRH5rBWeXM,The Life of a Showgirl (feat. Sabrina Carpenter),the life of a showgirl (feat. sabrina carpenter),False,False,327345986,125904
+2026-12-25,2026-12-26T13:17:39Z,6Wlq9rqkxrqj5Kls4Kw14H,evermore (feat. Bon Iver),evermore (feat. bon iver),False,False,326601729,98201
+2026-12-25,2026-12-26T13:17:39Z,79uDOz0zuuWS7HWxzMmTa2,Back To December (Taylor's Version),back to december,True,False,325555962,122361
+2026-12-25,2026-12-26T13:17:39Z,4NAmRvqSITAAzKWnC8yRq3,Everything Has Changed,everything has changed,False,False,324839924,39036
+2026-12-25,2026-12-26T13:17:39Z,6qnM0XXPZOINWA778uNqQ9,Welcome To New York,welcome to new york,False,False,321155949,63114
+2026-12-25,2026-12-26T13:17:39Z,0hhzNPE68LWLfgZwdpxVdR,us. (feat. Taylor Swift),us. (feat. taylor swift),False,True,320970777,104284
+2026-12-25,2026-12-26T13:17:39Z,4zmKGsrXjLmljb5fTaBTot,Snow On The Beach (feat. More Lana Del Rey),snow on the beach (feat. more lana del rey),False,False,319980987,87649
+2026-12-25,2026-12-26T13:17:39Z,01K4zKU104LyJ8gMb7227B,Nothing New (feat. Phoebe Bridgers) (Taylor’s Version) (From The Vault),nothing new (feat. phoebe bridgers),True,False,319941111,52621
+2026-12-25,2026-12-26T13:17:39Z,1dhMTsEZz6ZEquGvmzVoHn,The Alchemy,the alchemy,False,False,312362463,83832
+2026-12-25,2026-12-26T13:17:39Z,3z6XUommYDWPHeFhmhhT6j,Message In A Bottle (Taylor's Version) (From The Vault),message in a bottle,True,False,312151306,81211
+2026-12-25,2026-12-26T13:17:39Z,4V9NuhKQcUFt4cgbynHV79,Red,red,False,False,309932528,39907
+2026-12-25,2026-12-26T13:17:39Z,3xYJScVfxByb61dYHTwiby,Hits Different,hits different,False,False,309418183,55620
+2026-12-25,2026-12-26T13:17:39Z,18WFFUIsewmA8g31KAeo3e,The Prophecy,the prophecy,False,False,307233698,94565
+2026-12-25,2026-12-26T13:17:39Z,4CkgMiMqZ5JzW9iYXSTMTL,I Bet You Think About Me (feat. Chris Stapleton) (Taylor’s Version) (From The Vault),i bet you think about me (feat. chris stapleton),True,False,307002164,60352
+2026-12-25,2026-12-26T13:17:39Z,4NioO5R9sHEZh4cGzMHyNt,Say Don't Go (Taylor's Version) (From The Vault),say don't go,True,False,305910989,57155
+2026-12-25,2026-12-26T13:17:39Z,045ZeOHPIzhxxsm8bq5kyE,Out Of The Woods (Taylor's Version),out of the woods,True,False,304408169,108160
+2026-12-25,2026-12-26T13:17:39Z,43Ykum9T72UOPhBN31grpN,ivy,ivy,False,False,303408184,46742
+2026-12-25,2026-12-26T13:17:39Z,60hGQrn24APqEFSLObLeDc,Highway Don't Care,highway don't care,False,True,302722659,39610
+2026-12-25,2026-12-26T13:17:39Z,7G0gBu6nLdhFDPRLc0HdDG,Mine (Taylor's Version),mine,True,False,301178883,59429
+2026-12-25,2026-12-26T13:17:39Z,07NxDD1iKCHbAldceD7QLP,This Is Why We Can't Have Nice Things,this is why we can't have nice things,False,False,295754813,33535
+2026-12-25,2026-12-26T13:17:39Z,7F5oktn5YOsR9eR5YsFtqb,New Year’s Day,new year's day,False,False,289854955,73812
+2026-12-25,2026-12-26T13:17:39Z,20dYJ6Kq7Mdhr1O5pfwwNr,Ruin The Friendship,ruin the friendship,False,False,288267915,159618
+2026-12-25,2026-12-26T13:17:39Z,2QDyYdZyhlP2fp79KZX8Bi,mad woman,mad woman,False,False,287277923,33983
+2026-12-25,2026-12-26T13:17:39Z,7MbT4I8qGntX4fMdqMQgke,peace,peace,False,False,286205544,38707
+2026-12-25,2026-12-26T13:17:39Z,1kcwpPDQnqEqmezzXdJTCP,imgonnagetyouback,imgonnagetyouback,False,False,284915657,79661
+2026-12-25,2026-12-26T13:17:39Z,3fO566xJgwxIa3qGCGBvIC,Fresh Out The Slammer,fresh out the slammer,False,False,284817281,77665
+2026-12-25,2026-12-26T13:17:39Z,7c23fATbCtszPVqbkqzfX5,Actually Romantic,actually romantic,False,False,283335462,100804
+2026-12-25,2026-12-26T13:17:39Z,35RmrxZRsl1BTqoe3HFI4B,Wood,wood,False,False,282930554,82096
+2026-12-25,2026-12-26T13:17:39Z,5rcHBt2aNcGFWW0jaAUe1L,Mean,mean,False,False,280345678,32849
+2026-12-25,2026-12-26T13:17:39Z,00vJzaoxM3Eja1doBUhX0P,All Too Well,all too well,False,False,278839490,20073
+2026-12-25,2026-12-26T13:17:39Z,52OkpDsU6MmPx1AwGOb6Ap,cowboy like me,cowboy like me,False,False,278151613,55741
+2026-12-25,2026-12-26T13:17:39Z,7eGeUVeCEvEQrivmjl9Qn3,Teardrops On My Guitar - Radio Single Remix,teardrops on my guitar - radio single remix,False,False,277029453,35591
+2026-12-25,2026-12-26T13:17:39Z,5VYWxXUpxuxEmCqMLDqICo,long story short,long story short,False,False,275250591,40771
+2026-12-25,2026-12-26T13:17:39Z,0PWgAyoxsjwGRuFSO0fyya,Better Than Revenge,better than revenge,False,False,272256846,59369
+2026-12-25,2026-12-26T13:17:39Z,4XQ6epTGOH2Hq9rKY0qYrM,CANCELLED!,cancelled!,False,False,271355143,98120
+2026-12-25,2026-12-26T13:17:39Z,32mVHdy0bi1XKgr0ajsBlG,Picture To Burn,picture to burn,False,False,268568239,36074
+2026-12-25,2026-12-26T13:17:39Z,71CBDRKmF2VeRKYMG1DFBh,Bigger Than The Whole Sky,bigger than the whole sky,False,False,267367653,41920
+2026-12-25,2026-12-26T13:17:39Z,0z9UVN8VBHJ9HdfYsOuuNf,Safe & Sound - from The Hunger Games Soundtrack,safe & sound - from the hunger games soundtrack,False,False,264709024,31473
+2026-12-25,2026-12-26T13:17:39Z,6FmJKLpyCt42nP2IOVEVc2,Mine,mine,False,False,262212809,27024
+2026-12-25,2026-12-26T13:17:39Z,55Vf4bimc1Rtfg0PAQRAo2,happiness,happiness,False,False,261516518,48454
+2026-12-25,2026-12-26T13:17:39Z,5PxFv9yJEg9dxvbZggykro,So It Goes...,so it goes...,False,False,260941307,38211
+2026-12-25,2026-12-26T13:17:39Z,5uPaqMMt59KGrdKIitDRqa,"I Knew It, I Knew You - From ""Toy Story 5""","i knew it, i knew you - from ""toy story 5""",False,False,260177300,384065
+2026-12-25,2026-12-26T13:17:39Z,6MWoRt97mnSTXZhu3ggi9C,hoax,hoax,False,False,260046565,43416
+2026-12-25,2026-12-26T13:17:39Z,7qEUFOVcxRI19tbT68JcYK,Everything Has Changed (feat. Ed Sheeran) (Taylor’s Version),everything has changed (feat. ed sheeran),True,False,257664286,59882
+2026-12-25,2026-12-26T13:17:39Z,5tWxKWq1DSP1s9WQ5PWuqu,Paris,paris,False,False,255903240,34876
+2026-12-25,2026-12-26T13:17:39Z,0dAb8TY433dl3ZfXYCLE19,All You Had To Do Was Stay,all you had to do was stay,False,False,255544705,23887
+2026-12-25,2026-12-26T13:17:39Z,66tOfHVH3aUrscg8vExRV4,dorothea,dorothea,False,False,250850526,48502
+2026-12-25,2026-12-26T13:17:39Z,3pv7Q5v2dpdefwdWIvE7yH,Shake It Off (Taylor's Version),shake it off,True,False,249961551,83475
+2026-12-25,2026-12-26T13:17:39Z,08fa9LFcFBTcilB3iq2e2A,epiphany,epiphany,False,False,248453741,37428
+2026-12-25,2026-12-26T13:17:39Z,1QlJbqli3d3LZPDsKuWKCd,Eldest Daughter,eldest daughter,False,False,247716905,81799
+2026-12-25,2026-12-26T13:17:39Z,2awNGIJHodfLZSClB3PYhz,coney island (feat. The National),coney island (feat. the national),False,False,245437915,38694
+2026-12-25,2026-12-26T13:17:39Z,6xsEAm6w9oMQYYg3jkEkMT,Bad Blood,bad blood,False,False,243226726,47014
+2026-12-25,2026-12-26T13:17:39Z,4hqJ4bSlYJOXb6Z4SRmzxs,Long Live (Taylor's Version),long live,True,False,242930366,51072
+2026-12-25,2026-12-26T13:17:39Z,2vPMoMDXxu9uX1igWZmXSG,New Romantics (Taylor's Version),new romantics,True,False,242243195,69085
+2026-12-25,2026-12-26T13:17:39Z,6pYNq0ZwpPVazKzsqpf0G8,The Very First Night (Taylor's Version) (From The Vault),the very first night,True,False,241897121,30379
+2026-12-25,2026-12-26T13:17:39Z,5Bedn0svl0ZD7RGmJkmKKw,How Did It End?,how did it end?,False,False,238690428,56082
+2026-12-25,2026-12-26T13:17:39Z,62E2nR0od0M5HYxuYLaDz7,The Black Dog,the black dog,False,False,236425337,61777
+2026-12-25,2026-12-26T13:17:39Z,6N1K5OVVCopBjGViHs2IvP,The Joker And The Queen (feat. Taylor Swift),the joker and the queen (feat. taylor swift),False,True,235837663,20739
+2026-12-25,2026-12-26T13:17:39Z,1e72gbbH9cMDRdxgOA0kk0,Honey,honey,False,False,233902330,85660
+2026-12-25,2026-12-26T13:17:39Z,4OmFmE0fzcMG6g0Y8p4eSD,Better Man (Taylor's Version) (From The Vault),better man,True,False,230950921,72204
+2026-12-25,2026-12-26T13:17:39Z,0zEprKYeuGOIZoHyu6O1E2,the lakes - bonus track,the lakes - bonus track,False,False,224892125,33541
+2026-12-25,2026-12-26T13:17:39Z,06WgOCf0LV2h4keYXDRnuh,Clean,clean,False,False,222887867,17983
+2026-12-25,2026-12-26T13:17:39Z,5h2sBwpUSAndjObfU3ti2r,Sparks Fly,sparks fly,False,False,218926017,25825
+2026-12-25,2026-12-26T13:17:39Z,1SztNGCwEHJEVFx90E5g7D,High Infidelity,high infidelity,False,False,212949811,28044
+2026-12-25,2026-12-26T13:17:39Z,73W5aXorr5vxrySFcoZqIN,Renegade,renegade,False,True,212059573,100118
+2026-12-25,2026-12-26T13:17:39Z,4dYUOfmWna6DFccnz732n8,How You Get The Girl,how you get the girl,False,False,202091128,19675
+2026-12-25,2026-12-26T13:17:39Z,2h3MDMf8sd9s4XIzpTBIjX,I Can Fix Him (No Really I Can),i can fix him (no really i can),False,False,200455367,35540
+2026-12-25,2026-12-26T13:17:39Z,3MytWN8L7shNYzGl4tAKRp,Sparks Fly (Taylor’s Version),sparks fly,True,False,200416547,32503
+2026-12-25,2026-12-26T13:17:39Z,1hR8BSuEqPCCZfv93zzzz9,Welcome To New York (Taylor's Version),welcome to new york,True,False,200342365,33998
+2026-12-25,2026-12-26T13:17:39Z,2ByBBvpR9b7IynvRmnG7kG,Clean (Taylor's Version),clean,True,False,198382123,49320
+2026-12-25,2026-12-26T13:17:39Z,11hcBLPtbMp4aQI6zGQLub,Patient Zero,patient zero,False,False,198165999,832604
+2026-12-25,2026-12-26T13:17:39Z,3zMDGj4D8ogaYgAIZPeU7S,Peter,peter,False,False,194453751,59943
+2026-12-25,2026-12-26T13:17:39Z,3hlGuz3loYoLfI3bpwieWq,I Hate It Here,i hate it here,False,False,193331974,45550
+2026-12-25,2026-12-26T13:17:39Z,10GRRCR5fctuOF4GFmATJI,Dear Reader,dear reader,False,False,191719173,35206
+2026-12-25,2026-12-26T13:17:39Z,0NwGC0v03ysCYINtg6ns58,Better Than Revenge (Taylor's Version),better than revenge,True,False,191450913,25351
+2026-12-25,2026-12-26T13:17:39Z,05GsNucq8Bngd9fnd4fRa0,Begin Again (Taylor's Version),begin again,True,False,190020119,69004
+2026-12-25,2026-12-26T13:17:39Z,1UlhrRvYzbHEyugEDspXUB,Clara Bow,clara bow,False,False,189571107,33564
+2026-12-25,2026-12-26T13:17:39Z,4AYtqFyFbX0Xkc2wtcygTr,Soon You’ll Get Better (feat. The Chicks),soon you'll get better (feat. the chicks),False,False,187220777,20680
+2026-12-25,2026-12-26T13:17:39Z,1MaqkdFNIKPdpQGDzme5ss,Two Is Better Than One (feat. Taylor Swift),two is better than one (feat. taylor swift),False,True,186309794,44526
+2026-12-25,2026-12-26T13:17:39Z,1rmEsOezwf2lmIZTMAO5Ag,Chloe or Sam or Sophia or Marcus,chloe or sam or sophia or marcus,False,False,185693530,54017
+2026-12-25,2026-12-26T13:17:39Z,4UwqOWDpdeIDVQDuKT6iza,You Are In Love (Taylor's Version),you are in love,True,False,183733469,53952
+2026-12-25,2026-12-26T13:17:39Z,0v4z1tuZvn6LGknom9Qx7d,Babe (Taylor's Version) (From The Vault),babe,True,False,182394132,42759
+2026-12-25,2026-12-26T13:17:39Z,2913xXOVAIDAqxzV2g4VcU,The Bolter,the bolter,False,False,181524308,43493
+2026-12-25,2026-12-26T13:17:39Z,0y6kdSRCVQhSsHSpWvTUm7,The Last Time (feat. Gary Lightbody of Snow Patrol) (Taylor’s Version),the last time (feat. gary lightbody of snow patrol),True,False,177609934,33873
+2026-12-25,2026-12-26T13:17:39Z,0Om9WAB5RS09L80DyOfTNa,Tim McGraw,tim mcgraw,False,False,175172172,21986
+2026-12-25,2026-12-26T13:17:39Z,3wmN11qXGL0HyPojvEE1D9,I Wish You Would,i wish you would,False,False,174181305,15679
+2026-12-25,2026-12-26T13:17:39Z,4IQkfUsrwXol38VV3U7t7T,Run (feat. Ed Sheeran) (Taylor’s Version) (From The Vault),run (feat. ed sheeran),True,False,173645192,13372
+2026-12-25,2026-12-26T13:17:39Z,6GXgd1BPD9bUpqw5AntGV5,All You Had To Do Was Stay (Taylor's Version),all you had to do was stay,True,False,172529461,29306
+2026-12-25,2026-12-26T13:17:39Z,4pNApnaUWAL2J4KO2eqokq,Come Back...Be Here (Taylor's Version),come back...be here,True,False,172512271,37986
+2026-12-25,2026-12-26T13:17:39Z,6lzc0Al0zfZOIFsFvBS1ki,State Of Grace (Taylor's Version),state of grace,True,False,172186278,23633
+2026-12-25,2026-12-26T13:17:39Z,2fF3QzbGCrtrDXIdWcg1mv,The Story Of Us,the story of us,False,False,172081187,13795
+2026-12-25,2026-12-26T13:17:39Z,6RvRzl1YJTDnUvdOtV21IK,Wonderland,wonderland,False,False,170842177,12168
+2026-12-25,2026-12-26T13:17:39Z,5YL553x8sHderRBDlm3NM3,White Horse (Taylor’s Version),white horse,True,False,169605220,43156
+2026-12-25,2026-12-26T13:17:39Z,6T0sEnqjmHISIKwFETeeiP,Suburban Legends (Taylor's Version) (From The Vault),suburban legends,True,False,169467191,26481
+2026-12-25,2026-12-26T13:17:39Z,1SmiQ65iSAbPto6gPFlBYm,It’s Nice To Have A Friend,it's nice to have a friend,False,False,168644845,15668
+2026-12-25,2026-12-26T13:17:39Z,1XLc4irbX7oQSneh6gWv3O,Speak Now,speak now,False,False,167929396,16557
+2026-12-25,2026-12-26T13:17:39Z,7C0w28EsX0Um2FrZs9gso2,Glitch,glitch,False,False,166324506,20156
+2026-12-25,2026-12-26T13:17:39Z,16MVSD0mGI4RMQT83Qzm69,Should've Said No,should've said no,False,False,166115925,20839
+2026-12-25,2026-12-26T13:17:39Z,64FzgoLZ3oXu2SriZblHic,Bad Blood (Taylor's Version),bad blood,True,False,165876227,32314
+2026-12-25,2026-12-26T13:17:39Z,2KrOAg6FftbjgSKdd2a4rS,You Are In Love,you are in love,False,False,165692633,21815
+2026-12-25,2026-12-26T13:17:39Z,6a8aUhYbaQBUI8PcJ5ZmQ6,closure,closure,False,False,165659590,23903
+2026-12-25,2026-12-26T13:17:39Z,3K2es3gElMRJ3qvmPW442g,Dear John,dear john,False,False,161282537,15738
+2026-12-25,2026-12-26T13:17:39Z,1kdWw77ZpYOkhxeuhzU1j6,it’s time to go - bonus track,it's time to go - bonus track,False,False,160236597,26671
+2026-12-25,2026-12-26T13:17:39Z,43sE2O3skbGBpT2tO6fzv9,Fearless,fearless,False,False,159822616,25403
+2026-12-25,2026-12-26T13:17:39Z,1zU8j1x3yi9xalMF96pzKp,Dear John (Taylor's Version),dear john,True,False,159494363,23727
+2026-12-25,2026-12-26T13:17:39Z,6dTA6y0C2ReQklntzZl8l3,The Story Of Us (Taylor's Version),the story of us,True,False,158812641,33161
+2026-12-25,2026-12-26T13:17:39Z,4EF6IyONolQy0bIQXm2EmX,The Albatross,the albatross,False,False,157166998,29858
+2026-12-25,2026-12-26T13:17:39Z,1msEuwSBneBKpVCZQcFTsU,Forever & Always (Taylor’s Version),forever & always,True,False,156310467,20293
+2026-12-25,2026-12-26T13:17:39Z,59KOoHFcw5XfICnO57holu,Last Kiss (Taylor's Version),last kiss,True,False,155708173,55523
+2026-12-25,2026-12-26T13:17:39Z,5vyxXfD5gLlyPxGZMEjtmd,Crazier,crazier,False,False,155624926,24244
+2026-12-25,2026-12-26T13:17:39Z,5xXqyjLicvEpch72qEryFT,Speak Now (Taylor's Version),speak now,True,False,155192875,20769
+2026-12-25,2026-12-26T13:17:39Z,3S7HNKPakdwNEBFIVTL6dZ,Treacherous (Taylor's Version),treacherous,True,False,153884810,20064
+2026-12-25,2026-12-26T13:17:39Z,3jBMHD19RZdAqG9iFQh7xc,I Know Places,i know places,False,False,150786592,11395
+2026-12-25,2026-12-26T13:17:39Z,2G679wnKfyhUOeNx910OXg,Begin Again,begin again,False,False,150669004,17253
+2026-12-25,2026-12-26T13:17:39Z,43y1WpBdnEy5TR9aZoSQL9,I Wish You Would (Taylor's Version),i wish you would,True,False,149385356,27895
+2026-12-25,2026-12-26T13:17:39Z,4s8BIKx4Zh6ryAEz8RTlaU,Foolish One (Taylor’s Version) (From The Vault),foolish one,True,False,148210528,28376
+2026-12-25,2026-12-26T13:17:39Z,4EUQXLipplO2v9mVaqQtjc,Last Kiss,last kiss,False,False,147783802,23411
+2026-12-25,2026-12-26T13:17:39Z,30Y4CV7A6YqtQtTTo7Ue4j,Mean (Taylor's Version),mean,True,False,147600588,18795
+2026-12-25,2026-12-26T13:17:39Z,7ogK4lJDVDMU6A6vYR5rvD,thanK you aIMee,thank you aimee,False,False,146957161,26442
+2026-12-25,2026-12-26T13:17:39Z,73qMN9bXy7MSPwwGfH3wQr,Sad Beautiful Tragic (Taylor's Version),sad beautiful tragic,True,False,145893060,23736
+2026-12-25,2026-12-26T13:17:39Z,6qAcApH8obo8eqatCKUHd9,Bad Blood (feat. Kendrick Lamar) (Taylor's Version),bad blood (feat. kendrick lamar),True,False,144313824,17562
+2026-12-25,2026-12-26T13:17:39Z,1Zai5UJ2di3qEuR2HeT2s8,I Look in People's Windows,i look in people's windows,False,False,144021523,43391
+2026-12-25,2026-12-26T13:17:39Z,2slqvGLwzZZYsT4K4Y1GBC,Only The Young - Featured in Miss Americana,only the young - featured in miss americana,False,False,144019397,9422
+2026-12-25,2026-12-26T13:17:39Z,2nqio0SfWg6gh2eCtfuMa5,Fifteen (Taylor’s Version),fifteen,True,False,139994861,16462
+2026-12-25,2026-12-26T13:17:39Z,1HCdems7PQZRj42QDWLA0A,Timeless (Taylor’s Version) (From The Vault),timeless,True,False,139098320,25630
+2026-12-25,2026-12-26T13:17:39Z,4CHpVfAhuxNJ3ibExe6kxO,You All Over Me (feat. Maren Morris) (Taylor’s Version) (From The Vault),you all over me (feat. maren morris),True,False,137636607,11212
+2026-12-25,2026-12-26T13:17:39Z,4tMzIAFTFdqGBQLdfbPces,Haunted (Taylor's Version),haunted,True,False,136822010,25196
+2026-12-25,2026-12-26T13:17:39Z,0H2UD0LfSCiRr59YMGlCuS,Fifteen,fifteen,False,False,136169930,10745
+2026-12-25,2026-12-26T13:17:39Z,2r9CbjYgFhtAmcFv1cSquB,I Almost Do (Taylor's Version),i almost do,True,False,135465848,26073
+2026-12-25,2026-12-26T13:17:39Z,2ve0kuaWUCt4Zx8x4bf1MR,Wonderland (Taylor's Version),wonderland,True,False,133913680,27344
+2026-12-25,2026-12-26T13:17:39Z,75W3SngKzTuoQ94uLf3y82,How You Get The Girl (Taylor's Version),how you get the girl,True,False,133840394,26905
+2026-12-25,2026-12-26T13:17:39Z,0g4fMVo4JjwnIpTfFfLdxS,Cassandra,cassandra,False,False,133840282,24395
+2026-12-25,2026-12-26T13:17:39Z,4RMfSYDFkcz0bKoK8fHDgR,White Horse,white horse,False,False,131149017,14574
+2026-12-25,2026-12-26T13:17:39Z,4e3ZNTAV6PCrdYMUrUlMpQ,Electric Touch (feat. Fall Out Boy) (Taylor’s Version) (From The Vault),electric touch (feat. fall out boy),True,False,130432295,19910
+2026-12-25,2026-12-26T13:17:39Z,3oGVx9RBmiYGv5ZCecWLkx,Forever Winter (Taylor's Version) (From The Vault),forever winter,True,False,129144465,23938
+2026-12-25,2026-12-26T13:17:39Z,2f0GI2ZLUtbGqFx8t2Gk6A,I Know Places (Taylor's Version),i know places,True,False,128862091,23713
+2026-12-25,2026-12-26T13:17:39Z,40PXEOFLJc7UIpLMrhSfW1,Babe,babe,False,True,128461840,11023
+2026-12-25,2026-12-26T13:17:39Z,550erGcdD9n6PnwxrvYqZT,Hey Stephen (Taylor’s Version),hey stephen,True,False,126059244,15378
+2026-12-25,2026-12-26T13:17:39Z,7J4b3LVCIGO4CMBDFLPoP6,Holy Ground (Taylor's Version),holy ground,True,False,125624564,17329
+2026-12-25,2026-12-26T13:17:39Z,3oKMl2tJv4fdidkXUYMI5x,This Love,this love,False,False,125243392,12337
+2026-12-25,2026-12-26T13:17:39Z,4ABYxlb92WBIjHu7TIKmml,Castles Crumbling (feat. Hayley Williams) (Taylor’s Version) (From The Vault),castles crumbling (feat. hayley williams),True,False,124493745,20324
+2026-12-25,2026-12-26T13:17:39Z,6CB7DczrX9ZJB9Wkjegmaq,Haunted,haunted,False,False,123783342,13601
+2026-12-25,2026-12-26T13:17:39Z,4ewAfHYpDTzpW1GKO44CVP,Long Live,long live,False,False,122578575,13583
+2026-12-25,2026-12-26T13:17:39Z,4i6cwNY6oIUU2XZxPIw82Y,Karma (feat. Ice Spice),karma (feat. ice spice),False,False,119616728,13769
+2026-12-25,2026-12-26T13:17:39Z,1DTRUYVd8rYpla9hhVVwjo,The Manuscript,the manuscript,False,False,119537229,30038
+2026-12-25,2026-12-26T13:17:39Z,7eQj6r5PIdYKEIZjucBMcq,Stay Stay Stay (Taylor's Version),stay stay stay,True,False,119422391,13534
+2026-12-25,2026-12-26T13:17:39Z,0zo975x58DlXbZllWvfYhg,When Emma Falls in Love (Taylor’s Version) (From The Vault),when emma falls in love,True,False,116694217,14119
+2026-12-25,2026-12-26T13:17:39Z,6INztpNwOTlfSKTuPo0HOP,The Alcott (feat. Taylor Swift),the alcott (feat. taylor swift),False,True,110958051,45281
+2026-12-25,2026-12-26T13:17:39Z,4e5ayHsOLJNLTGfjau2mEw,The Lucky One (Taylor's Version),the lucky one,True,False,106683423,13768
+2026-12-25,2026-12-26T13:17:39Z,7eResoqEJJAVTkQYSqvO3P,That’s When (feat. Keith Urban) (Taylor’s Version) (From The Vault),that's when (feat. keith urban),True,False,105165940,10139
+2026-12-25,2026-12-26T13:17:39Z,6iiAfo4wTA2CVC3Uwx9uh8,You’re Not Sorry (Taylor’s Version),you're not sorry,True,False,104270505,15387
+2026-12-25,2026-12-26T13:17:39Z,1UPDfqsVIZLEiZeMuUsni2,Never Grow Up,never grow up,False,False,104244402,12215
+2026-12-25,2026-12-26T13:17:39Z,0q6vsjvnCIWrtwRckCV7y0,If This Was A Movie (Taylor’s Version),if this was a movie,True,False,104146798,20562
+2026-12-25,2026-12-26T13:17:39Z,1cSFlSBdpT4F5vb1frQ231,The Other Side Of The Door (Taylor’s Version),the other side of the door,True,False,103727918,15053
+2026-12-25,2026-12-26T13:17:39Z,2CnjDMdpRjlWv04Xk3s6MW,Robin,robin,False,False,103708467,22183
+2026-12-25,2026-12-26T13:17:39Z,0NRHj8hDwwmSPaA41o379r,The Moment I Knew (Taylor's Version),the moment i knew,True,False,101638537,18584
+2026-12-25,2026-12-26T13:17:39Z,7A2cNLRT0YJc1yjxHlKihs,Starlight (Taylor's Version),starlight,True,False,100341895,13816
+2026-12-25,2026-12-26T13:17:39Z,4axSuOg3BqsowKjRpj59RU,Carolina - From The Motion Picture “Where The Crawdads Sing”,carolina - from the motion picture “where the crawdads sing”,False,False,99603090,13036
+2026-12-25,2026-12-26T13:17:39Z,4uuEGH5SVuzkkSFjo2DEiY,Don’t You (Taylor’s Version) (From The Vault),don't you,True,False,98586576,15537
+2026-12-25,2026-12-26T13:17:39Z,2EFZ9emtKWEglWUQGEQ3P9,Never Grow Up (Taylor's Version),never grow up,True,False,98438286,22196
+2026-12-25,2026-12-26T13:17:39Z,0tQ9vBYpldCuikPsbgOVKA,Untouchable (Taylor’s Version),untouchable,True,False,94861915,23865
+2026-12-25,2026-12-26T13:17:39Z,2bzUVEvpZ7At5cYz1kOLI9,Gasoline (feat. Taylor Swift),gasoline (feat. taylor swift),False,True,93730665,11748
+2026-12-25,2026-12-26T13:17:39Z,7HC7R2D8WjXVcUHJyEGjRs,Breathe (feat. Colbie Caillat) (Taylor’s Version),breathe (feat. colbie caillat),True,False,92937865,12777
+2026-12-25,2026-12-26T13:17:39Z,0lJWmQO1fw1Tr2p2M1m5cw,Both of Us (feat. Taylor Swift),both of us (feat. taylor swift),False,True,91304628,12244
+2026-12-25,2026-12-26T13:17:39Z,6Q237Ts37YGYRIi5Vy5lVX,Safe & Sound (feat. Joy Williams and John Paul White) (Taylor’s Version),safe & sound (feat. joy williams and john paul white),True,False,89084632,18683
+2026-12-25,2026-12-26T13:17:39Z,3fGnrtrtL1IHSX9t4DKOYf,Cornelia Street - Live From Paris,cornelia street - live from paris,False,False,88763944,17172
+2026-12-25,2026-12-26T13:17:39Z,31ST0tkNT35SKBxuZzslIn,The Way I Loved You,the way i loved you,False,False,88446078,11995
+2026-12-25,2026-12-26T13:17:39Z,3yNJkriPzWjkkDAWHIAVUq,Ours (Taylor’s Version),ours,True,False,87822865,14075
+2026-12-25,2026-12-26T13:17:39Z,1n3b9Eekoy3S9ZSZ5DmTW1,All Too Well (Sad Girl Autumn Version) - Recorded at Long Pond Studios,all too well (sad girl autumn version) - recorded at long pond studios,False,False,84990377,52591
+2026-12-25,2026-12-26T13:17:39Z,5eGX87IiKsGuzS3iw4CfCX,September - Recorded at The Tracking Room Nashville,september - recorded at the tracking room nashville,False,False,84245024,5518
+2026-12-25,2026-12-26T13:17:39Z,7k7BOXE4u6luKTwcLEAyrd,Back To December - Acoustic,back to december - acoustic,False,False,83143893,4353
+2026-12-25,2026-12-26T13:17:39Z,0DMVrlMUn01M0IcpDbwgu7,Girl At Home (Taylor's Version),girl at home,True,False,82673504,10920
+2026-12-25,2026-12-26T13:17:39Z,2m3ObD945KvpE5y9A1eUWm,Jump Then Fall (Taylor’s Version),jump then fall,True,False,81986536,12885
+2026-12-25,2026-12-26T13:17:39Z,0V3SNHDka1JSCP71HAzpxw,Ours,ours,False,False,80859166,6296
+2026-12-25,2026-12-26T13:17:39Z,34V9RiEPe8MNdU32qJsJa1,We Were Happy (Taylor’s Version) (From The Vault),we were happy,True,False,78857387,7701
+2026-12-25,2026-12-26T13:17:39Z,0k0vFacOHNuArLWMiH60p7,Tell Me Why (Taylor’s Version),tell me why,True,False,78654178,9197
+2026-12-25,2026-12-26T13:17:39Z,5jAIouBES8LWMiriuNq170,State Of Grace (Acoustic Version) (Taylor's Version),state of grace (acoustic version),True,False,77911825,13416
+2026-12-25,2026-12-26T13:17:39Z,3oxgFdIlxFEDEJqn7k5TVN,Breathe,breathe,False,False,77600875,6389
+2026-12-25,2026-12-26T13:17:39Z,2JoJrsEV15OzbijS47lids,Today Was A Fairytale (Taylor’s Version),today was a fairytale,True,False,77360973,10234
+2026-12-25,2026-12-26T13:17:39Z,6ON9UuIq49xXY9GPmHIYRp,The Best Day (Taylor’s Version),the best day,True,False,76673101,11976
+2026-12-25,2026-12-26T13:17:39Z,3n9mzjgAzjyKawvbHzciXF,The Last Time,the last time,False,False,75397330,6606
+2026-12-25,2026-12-26T13:17:39Z,2j7wI9QWrP8cjKDdOLVQTU,Babylon,babylon,False,False,75143042,220452
+2026-12-25,2026-12-26T13:17:39Z,4qUijfYU8EoIWiY6oSyrgT,Bye Bye Baby (Taylor’s Version) (From The Vault),bye bye baby,True,False,73919696,7026
+2026-12-25,2026-12-26T13:17:39Z,01QdEx6kFr78ZejhQtWR5m,Forever & Always (Piano Version) (Taylor’s Version),forever & always (piano version),True,False,73209245,10269
+2026-12-25,2026-12-26T13:17:39Z,12nBPF4Rh4XLFJV0YLN7uj,Innocent (Taylor's Version),innocent,True,False,72433839,11793
+2026-12-25,2026-12-26T13:17:39Z,6Py8IKZqDyU8aQVrjilbJw,I'm Only Me When I'm With You,i'm only me when i'm with you,False,False,72153415,9600
+2026-12-25,2026-12-26T13:17:39Z,0YRGTdfmJPALpglAaraYUr,State Of Grace,state of grace,False,False,71239261,7702
+2026-12-25,2026-12-26T13:17:39Z,3gyJbNBTRVRdZDA1yO3clm,Pink Clouding,pink clouding,False,False,70753747,210620
+2026-12-25,2026-12-26T13:17:39Z,5VwFkx7JOimOGTYfha5rs1,I Almost Do,i almost do,False,False,69462608,5640
+2026-12-25,2026-12-26T13:17:39Z,2QrQCMel6v2JiLxqrg4p2O,Mary's Song (Oh My My My),mary's song (oh my my my),False,False,67479566,9388
+2026-12-25,2026-12-26T13:17:39Z,7N015NTIWGjQDddHUdHPoO,exile (feat. Bon Iver) - the long pond studio sessions,exile (feat. bon iver) - the long pond studio sessions,False,False,65728734,13793
+2026-12-25,2026-12-26T13:17:39Z,1qLeEu4iXEclkLwoBlMiou,Stay Stay Stay,stay stay stay,False,False,64983289,9513
+2026-12-25,2026-12-26T13:17:39Z,7uxkx8HPBYkJKcimOyggUM,Cleveland!,cleveland!,False,False,63980126,168090
+2026-12-25,2026-12-26T13:17:39Z,0QCS4NpURHvWdF1icdkfBw,Forever & Always,forever & always,False,False,63117248,6594
+2026-12-25,2026-12-26T13:17:39Z,0r3U7SOcoj4DIEyN44Lt5z,Treacherous,treacherous,False,False,62780299,5203
+2026-12-25,2026-12-26T13:17:39Z,4hCZk6WJBFQeG3P7WsyntI,Holy Ground,holy ground,False,False,62772217,5820
+2026-12-25,2026-12-26T13:17:39Z,3ExweHKZF9B752DPQByRVT,Change (Taylor’s Version),change,True,False,61958466,7375
+2026-12-25,2026-12-26T13:17:39Z,4evLyY5Ue1Wesc61t2KXAU,Superman (Taylor’s Version),superman,True,False,61950837,9580
+2026-12-25,2026-12-26T13:17:39Z,7an1exwMnfYRcdVQm0yDev,Cold As You,cold as you,False,False,61823695,8503
+2026-12-25,2026-12-26T13:17:39Z,7nWui6jiMM2m9qFmET1Mtj,Ronan (Taylor's Version),ronan,True,False,61650269,8556
+2026-12-25,2026-12-26T13:17:39Z,2RSYYe7LhKFxIi50T5XtUo,A Place in this World,a place in this world,False,False,61153554,9107
+2026-12-25,2026-12-26T13:17:39Z,0UAdDYrkCvVQftaKpL6q5f,the lakes - original version,the lakes - original version,False,False,59119774,6251
+2026-12-25,2026-12-26T13:17:39Z,0mTgFzkDgSAF3nJY25XCXG,Innocent,innocent,False,False,58999194,4475
+2026-12-25,2026-12-26T13:17:39Z,0GxW5K0qzrq7L1jwSY5OmY,Mine - POP Mix,mine - pop mix,False,False,58293289,3634
+2026-12-25,2026-12-26T13:17:39Z,0TYJbIHBtmWy9ugtU9BcbE,Hey Stephen,hey stephen,False,False,58051581,5830
+2026-12-25,2026-12-26T13:17:39Z,1n2wszmJyVkw6FHqyLnQsY,Come In With The Rain (Taylor’s Version),come in with the rain,True,False,56870322,7013
+2026-12-25,2026-12-26T13:17:39Z,1Fj0T1XKuhRu7EZzJ7NJIK,Delicate - Recorded at The Tracking Room Nashville,delicate - recorded at the tracking room nashville,False,False,56867133,10081
+2026-12-25,2026-12-26T13:17:39Z,3lXekiVK1ZPZbKconsys73,The Story Of Us,the story of us,False,False,55409852,8046
+2026-12-25,2026-12-26T13:17:39Z,2Sy2oGjP5RYB4cLVoDU0Gz,Delicate - Seeb Remix,delicate - seeb remix,False,False,55019794,5108
+2026-12-25,2026-12-26T13:17:39Z,0gPmM1WtVRg3uENW3o8bfx,Eyes Open (Taylor's Version),eyes open,True,False,53262466,6361
+2026-12-25,2026-12-26T13:17:39Z,0VcFAmEODhbIL9Sx2zufia,You're Not Sorry,you're not sorry,False,False,52506491,5237
+2026-12-25,2026-12-26T13:17:39Z,51A8eKvvZz9uydvIZ7xRSV,Superstar (Taylor’s Version),superstar,True,False,51238548,6851
+2026-12-25,2026-12-26T13:17:39Z,5tSmAABuoOfR59lrtXdDqm,If This Was A Movie,if this was a movie,False,False,51210978,5582
+2026-12-25,2026-12-26T13:17:39Z,4pJi1rVt9GNegU9kywjg4z,Teardrops on My Guitar - Pop Version,teardrops on my guitar - pop version,False,False,50577565,8930
+2026-12-25,2026-12-26T13:17:39Z,37jfioVu3Bd2Du9bteXNDU,Cruel Summer - LP Giobbi Remix,cruel summer - lp giobbi remix,False,False,50394558,9300
+2026-12-25,2026-12-26T13:17:39Z,24ksPWXKg1k7OOG57pufED,The Lucky One,the lucky one,False,False,49861189,4084
+2026-12-25,2026-12-26T13:17:39Z,2ZoOmCSgj0ypVAmGd1ve4y,Stay Beautiful,stay beautiful,False,False,49844290,6855
+2026-12-25,2026-12-26T13:17:39Z,7txpzmA69zyk50K3ZyZSzC,Starlight,starlight,False,False,49793974,5072
+2026-12-25,2026-12-26T13:17:39Z,2hmafYGj1CXYKIYcMnX4lj,cardigan - cabin in candlelight version,cardigan - cabin in candlelight version,False,False,49140891,5421
+2026-12-25,2026-12-26T13:17:39Z,0kqC185OTcnuhbz4T7g5RB,Invisible,invisible,False,False,48936324,6506
+2026-12-25,2026-12-26T13:17:39Z,5hiqtrACtMJkNpaNHj0n9Z,Come Back...Be Here,come back...be here,False,False,48894441,5574
+2026-12-25,2026-12-26T13:17:39Z,4qNEi8zGIYLiMtoW8OaJdx,Tied Together with a Smile,tied together with a smile,False,False,48144154,6666
+2026-12-25,2026-12-26T13:17:39Z,7APTsjmZbj7TFXQJAiRti4,The Best Day,the best day,False,False,47862607,5519
+2026-12-25,2026-12-26T13:17:39Z,3oF7Or7T35yhQbGxbCGvRX,Death By A Thousand Cuts - Live From Paris,death by a thousand cuts - live from paris,False,False,47810943,6030
+2026-12-25,2026-12-26T13:17:39Z,2IprIjGNRlj3TfqUWCAo0C,Last Christmas,last christmas,False,False,47005761,243114
+2026-12-25,2026-12-26T13:17:39Z,1gejz5ROvJBUb6WJzkMAcc,Fortnight (feat. Post Malone) - BLOND:ISH Remix,fortnight (feat. post malone) - blond:ish remix,False,False,45641668,11902
+2026-12-25,2026-12-26T13:17:39Z,6LKjHhOW1az75pCQ9XJJtF,Sad Beautiful Tragic,sad beautiful tragic,False,False,45521957,4237
+2026-12-25,2026-12-26T13:17:39Z,2QA3IixpRcKyOdG7XDzRgv,The Outside,the outside,False,False,44657352,6544
+2026-12-25,2026-12-26T13:17:39Z,2Ta5c5Z6DvM8GX0U1polSo,willow - dancing witch version (Elvira remix),willow - dancing witch version (elvira remix),False,False,44407253,2483
+2026-12-25,2026-12-26T13:17:39Z,2oWpe2L8ypC080BxpDVuTY,Anti-Hero - Kungs Remix,anti-hero - kungs remix,False,False,44164477,7098
+2026-12-25,2026-12-26T13:17:39Z,5RaBeejGtdPEszYEKYECs2,Love Story (Taylor's Version) - Elvira Remix,love story - elvira remix,True,False,41988191,3551
+2026-12-25,2026-12-26T13:17:39Z,6PlBKImSl4AZoxBU7F649D,The Fate of Ophelia - Loud Luxury Remix,the fate of ophelia - loud luxury remix,False,False,40578717,60832
+2026-12-25,2026-12-26T13:17:39Z,2d3d9xZutJjmUpntiyHt3F,Anti-Hero - Acoustic Version,anti-hero - acoustic version,False,False,40030754,4524
+2026-12-25,2026-12-26T13:17:39Z,6EXHGKZ79AUTzCe9BMZjhT,Cruel Summer - Live from TS | The Eras Tour,cruel summer - live from ts | the eras tour,False,False,39328826,6419
+2026-12-25,2026-12-26T13:17:39Z,7ryS0xBZNYjQqql34GCkDp,Daylight - Live From Paris,daylight - live from paris,False,False,38515907,8773
+2026-12-25,2026-12-26T13:17:39Z,3EPgWM1zfTSzEc0z4AwWTM,cardigan - the long pond studio sessions,cardigan - the long pond studio sessions,False,False,38276566,15012
+2026-12-25,2026-12-26T13:17:39Z,1spLfUJxtyVyiKKTegQ2r4,A Perfectly Good Heart,a perfectly good heart,False,False,37297449,5070
+2026-12-25,2026-12-26T13:17:39Z,0w09meSaEdiMqYqb5y6w62,Tell Me Why,tell me why,False,False,36972491,3479
+2026-12-25,2026-12-26T13:17:39Z,1P5QpwOgXJuoVTm3CWbnLY,Today Was A Fairytale - US Version,today was a fairytale - us version,False,False,36900791,3334
+2026-12-25,2026-12-26T13:17:39Z,05kJkr80XEaZeN8kxyQoFp,Lavender Haze - Acoustic Version,lavender haze - acoustic version,False,False,35661460,4286
+2026-12-25,2026-12-26T13:17:39Z,5AsmAjBSSQjRPWgAYIp8tm,The Moment I Knew,the moment i knew,False,False,35429789,2631
+2026-12-25,2026-12-26T13:17:39Z,5mdNyCS7ttVcAyVYOIFEjs,my tears ricochet - the long pond studio sessions,my tears ricochet - the long pond studio sessions,False,False,34802679,9484
+2026-12-25,2026-12-26T13:17:39Z,06zIBqLC9ZRm5i0iMf0kHI,Renegade - Pop Version,renegade - pop version,False,True,32579880,14816
+2026-12-25,2026-12-26T13:17:39Z,1gaLZjPrDnHQWJds2Jg4KT,this is me trying - the long pond studio sessions,this is me trying - the long pond studio sessions,False,False,32271878,11473
+2026-12-25,2026-12-26T13:17:39Z,5PSOWHll3h3Vy226xSJk0M,Change,change,False,False,31955004,3204
+2026-12-25,2026-12-26T13:17:39Z,2msvOEbkK50foYf9BMXr2X,Lover - First Dance Remix,lover - first dance remix,False,False,31842153,4831
+2026-12-25,2026-12-26T13:17:39Z,1Ygm9KdH3wbzDekO8JgxcW,...Ready For It? - BloodPop® Remix,...ready for it? - bloodpop® remix,False,False,31544713,6085
+2026-12-25,2026-12-26T13:17:39Z,46HGgtwmmuEB8mvDCyjyAc,Forever & Always - Piano Version,forever & always - piano version,False,False,30819331,2193
+2026-12-25,2026-12-26T13:17:39Z,4MGexoZc12lqE0hYkq9YYx,august - the long pond studio sessions,august - the long pond studio sessions,False,False,30812613,4762
+2026-12-25,2026-12-26T13:17:39Z,5KxZfCXXmVvKhPo8hQz2pS,Lavender Haze - Felix Jaehn Remix,lavender haze - felix jaehn remix,False,False,30413588,2534
+2026-12-25,2026-12-26T13:17:39Z,5zytSTR2g0I9psX2Z12ex6,Jump Then Fall,jump then fall,False,False,29772926,3250
+2026-12-25,2026-12-26T13:17:39Z,6aJ0ipi4EPmu1aTbFeXZnw,Superman,superman,False,False,29210639,2249
+2026-12-25,2026-12-26T13:17:39Z,6SdBf0ZsJZoKaH5zcDaz9X,Haunted - Acoustic Version,haunted - acoustic version,False,False,29202090,2759
+2026-12-25,2026-12-26T13:17:39Z,16M9Rxid0nXhVmme7lzVwN,Anti-Hero (feat. Bleachers),anti-hero (feat. bleachers),False,False,28653897,4036
+2026-12-25,2026-12-26T13:17:39Z,0RFCHlNuTeUHIB36VuVbOL,"Sweeter Than Fiction - From ""One Chance"" Soundtrack","sweeter than fiction - from ""one chance"" soundtrack",False,False,27882892,5295
+2026-12-25,2026-12-26T13:17:39Z,2IZ00ed83ygPIiacYScWUE,Untouchable,untouchable,False,False,27541849,3509
+2026-12-25,2026-12-26T13:17:39Z,5G9AVKld9q7DCrmoY42raf,State Of Grace - Acoustic,state of grace - acoustic,False,False,26529659,1831
+2026-12-25,2026-12-26T13:17:39Z,6cf6rLb8qcklvJv90W6HCW,Girl At Home,girl at home,False,False,26435408,2435
+2026-12-25,2026-12-26T13:17:39Z,08J4bMHbILkwSIhbtrcvjN,the 1 - the long pond studio sessions,the 1 - the long pond studio sessions,False,False,26036257,3962
+2026-12-25,2026-12-26T13:17:39Z,3tGq7hWDCtrnL83y5OGual,Message In A Bottle (Fat Max G Remix) (Taylor’s Version),message in a bottle (fat max g remix),True,False,25850757,3696
+2026-12-25,2026-12-26T13:17:39Z,2yceD2hx5HhOLgkm1CITCi,mirrorball - the long pond studio sessions,mirrorball - the long pond studio sessions,False,False,25004355,5214
+2026-12-25,2026-12-26T13:17:39Z,7FKbTRXXIWVFQmPH8zGfU0,The Man - Live From Paris,the man - live from paris,False,False,24777176,2222
+2026-12-25,2026-12-26T13:17:39Z,3JNaLxAymiSUMrmjOarjeo,The Fate of Ophelia - The Chainsmokers Remix,the fate of ophelia - the chainsmokers remix,False,False,24275896,17722
+2026-12-25,2026-12-26T13:17:39Z,2BUTSRKPGRsyc9FnsC5Udd,Fortnight (feat. Post Malone) - Acoustic Version,fortnight (feat. post malone) - acoustic version,False,False,23990553,13820
+2026-12-25,2026-12-26T13:17:39Z,560uQyz3p5G9WdnMX39xc6,illicit affairs - the long pond studio sessions,illicit affairs - the long pond studio sessions,False,False,23222222,6235
+2026-12-25,2026-12-26T13:17:39Z,6mqyTq948oap5AkyTsd6XF,the lakes - the long pond studio sessions,the lakes - the long pond studio sessions,False,False,22686437,3662
+2026-12-25,2026-12-26T13:17:39Z,7wo2UNeQBowm28hfAJsEMz,Birch,birch,False,True,22164743,8626
+2026-12-25,2026-12-26T13:17:39Z,6C0H8ts9M6deezz0yYR6LK,Anti-Hero - ILLENIUM Remix,anti-hero - illenium remix,False,False,22114994,3360
+2026-12-25,2026-12-26T13:17:39Z,2evEoQAhIMaa9PfjTT5skG,"Beautiful Ghosts - From The Motion Picture Soundtrack ""Cats""","beautiful ghosts - from the motion picture soundtrack ""cats""",False,False,21270225,2272
+2026-12-25,2026-12-26T13:17:39Z,3lcWDG62OH0cH5GHLdT5X4,The Fate of Ophelia - Alone In My Tower Acoustic Version,the fate of ophelia - alone in my tower acoustic version,False,False,21209655,8764
+2026-12-25,2026-12-26T13:17:39Z,77d7q9TNbsIDmRTDPkPv3L,willow - lonely witch version,willow - lonely witch version,False,False,21110891,2947
+2026-12-25,2026-12-26T13:17:39Z,1qwClaxDb5fCrLjXaAmB35,Wi$h Li$t - Settled Down Acoustic Version,wi$h li$t - settled down acoustic version,False,False,20879342,15940
+2026-12-25,2026-12-26T13:17:39Z,6F67FNdOBNMFzxdj1CQ5pL,Lavender Haze - Snakehips Remix,lavender haze - snakehips remix,False,False,20320486,3340
+2026-12-25,2026-12-26T13:17:39Z,4pl5zcqCv4vc3cB7M4MZ6f,Come In With The Rain,come in with the rain,False,False,20018556,1948
+2026-12-25,2026-12-26T13:17:39Z,28tIMaewZuGR8urkvFhQyA,the last great american dynasty - the long pond studio sessions,the last great american dynasty - the long pond studio sessions,False,False,19773402,3009
+2026-12-25,2026-12-26T13:17:39Z,4mqgn90sCeVSYqcoftTQTd,Red - Original Demo Recording,red - original demo recording,False,False,19761468,1565
+2026-12-25,2026-12-26T13:17:39Z,5VDHMi7own9vDZjiwDES1e,Wildest Dreams - R3hab Remix,wildest dreams - r3hab remix,False,False,19640663,5234
+2026-12-25,2026-12-26T13:17:39Z,4cOWq0cVsKjxaQpRMbDoH1,seven - the long pond studio sessions,seven - the long pond studio sessions,False,False,19231811,3058
+2026-12-25,2026-12-26T13:17:39Z,0xvsgzM8AtBtRHZm5rav8A,The Other Side Of The Door,the other side of the door,False,False,19151969,2732
+2026-12-25,2026-12-26T13:17:39Z,7Bjf96uNizpvXLvNyOJpst,You Need To Calm Down - Clean Bandit Remix,you need to calm down - clean bandit remix,False,False,19087500,1461
+2026-12-25,2026-12-26T13:17:39Z,71IScwIe7bcIlpnlkbKVQw,Santa Baby,santa baby,False,False,18765771,124975
+2026-12-25,2026-12-26T13:17:39Z,5KByGq0JijSSDcy0qzuINs,invisible string - the long pond studio sessions,invisible string - the long pond studio sessions,False,False,18651474,3122
+2026-12-25,2026-12-26T13:17:39Z,7BT9K9BDqq6HI2oWH5UMZQ,Treacherous - Original Demo Recording,treacherous - original demo recording,False,False,18565528,1270
+2026-12-25,2026-12-26T13:17:39Z,1u4HUiREUR6vX1W1RYG2Tm,All Too Well (10 Minute Version) (The Short Film),all too well (10 minute version) (the short film),False,False,18229054,3602
+2026-12-25,2026-12-26T13:17:39Z,1mh5dObNoOvCfHmXnhvDEK,betty - the long pond studio sessions,betty - the long pond studio sessions,False,False,17887035,2678
+2026-12-25,2026-12-26T13:17:39Z,0QTBsdoJhamY3Aid3fOsOd,hoax - the long pond studio sessions,hoax - the long pond studio sessions,False,False,17513351,3006
+2026-12-25,2026-12-26T13:17:39Z,50ho0AOvkm8E5l8zf7OfJI,Christmas Tree Farm - Old Timey Version,christmas tree farm - old timey version,False,False,17254064,134478
+2026-12-25,2026-12-26T13:17:39Z,06FXaDDdg0BzXl15cthMS5,Should've Said No - The 3D Concert Experience,should've said no - the 3d concert experience,False,True,16854813,4283
+2026-12-25,2026-12-26T13:17:39Z,14Bljc3pOOG0xQX3wqhLN9,SuperStar,superstar,False,False,16538512,1744
+2026-12-25,2026-12-26T13:17:39Z,77p4fRpoeiZMtUy3P9kN21,willow - 90's trend remix,willow - 90's trend remix,False,False,16476965,1133
+2026-12-25,2026-12-26T13:17:39Z,2fgiBCtbWo8pijF6M7pN1i,The Archer - Live From Paris,the archer - live from paris,False,False,16472206,3114
+2026-12-25,2026-12-26T13:17:39Z,4YHHz3VIXgNDGdoL9xC1tx,peace - the long pond studio sessions,peace - the long pond studio sessions,False,False,15958005,2789
+2026-12-25,2026-12-26T13:17:39Z,04xrhDrQ2WOW8GLwu7kbc0,mad woman - the long pond studio sessions,mad woman - the long pond studio sessions,False,False,15822328,2635
+2026-12-25,2026-12-26T13:17:39Z,0BSmbCIY36iw04azzJ3S0S,Drops Of Jupiter - Live/2011,drops of jupiter - live/2011,False,False,15577319,2232
+2026-12-25,2026-12-26T13:17:39Z,1IsquhJFJ0qcFZI7FeAEuN,Back To December/Apologize/You're Not Sorry - Live/2011/Medley,back to december/apologize/you're not sorry - live/2011/medley,False,False,15452737,2618
+2026-12-25,2026-12-26T13:17:39Z,60oZARTE1kCh5ntBfeO1XB,Teardrops On My Guitar,teardrops on my guitar,False,False,14860150,1572
+2026-12-25,2026-12-26T13:17:39Z,4lD3RXyvHpJsM3BhIEC4aA,Lover - Live From Paris,lover - live from paris,False,False,14840627,2417
+2026-12-25,2026-12-26T13:17:39Z,4yyKppX85ZkmlGOC2toBZA,epiphany - the long pond studio sessions,epiphany - the long pond studio sessions,False,False,14538618,2675
+2026-12-25,2026-12-26T13:17:39Z,0Ny2HkSrLtvmBVwCQywyip,Opalite - Life Is A Song Acoustic Version,opalite - life is a song acoustic version,False,False,13469045,5448
+2026-12-25,2026-12-26T13:17:39Z,1g09DZjQ7yBommCT6POY2n,Christmases When You Were Mine,christmases when you were mine,False,False,12681232,61489
+2026-12-25,2026-12-26T13:17:39Z,12xIjI9A9UlB6zEc7kyZ06,"Carolina - ""Where The Crawdads Sing"" - Video Edition","carolina - ""where the crawdads sing"" - video edition",False,False,12418943,1386
+2026-12-25,2026-12-26T13:17:39Z,4UBWugj5D20ZveyzdGpqvD,Elizabeth Taylor - So Glamorous Cabaret Version,elizabeth taylor - so glamorous cabaret version,False,False,12317714,5105
+2026-12-25,2026-12-26T13:17:39Z,3RNDw7yywLNyawDKV99hTx,Love Story - Digital Dog Remix,love story - digital dog remix,False,False,11972778,1350
+2026-12-25,2026-12-26T13:17:39Z,1hm4V38egkiHOgxTUpu0zg,betty - Live from the 2020 Academy of Country Music Awards,betty - live from the 2020 academy of country music awards,False,False,11757897,1263
+2026-12-25,2026-12-26T13:17:39Z,5F7hpFKLmWgMHGxQuwssuv,willow - moonlit witch version,willow - moonlit witch version,False,False,11249445,1261
+2026-12-25,2026-12-26T13:17:39Z,6hKfPNnVlA2cgTgKj6Vgcw,Ruin The Friendship - My Advice Version,ruin the friendship - my advice version,False,False,11125795,9679
+2026-12-25,2026-12-26T13:17:39Z,31JVjy3XWnh6C2zf4kLCXN,Christmas Must Be Something More,christmas must be something more,False,False,10800887,66341
+2026-12-25,2026-12-26T13:17:39Z,1aBJNc2thaKyh5THWzIqHX,Sparks Fly - Live/2011,sparks fly - live/2011,False,False,10615492,961
+2026-12-25,2026-12-26T13:17:39Z,36a08nLG1xazGaaVKK0vv7,You Need To Calm Down - Live From Paris,you need to calm down - live from paris,False,False,10589149,1530
+2026-12-25,2026-12-26T13:17:39Z,6KF9xd2hBLuexrmBX4vUWD,Bette Davis Eyes - Live/2011,bette davis eyes - live/2011,False,False,10364362,1089
+2026-12-25,2026-12-26T13:17:39Z,5fOV54t6mMYv3H9CsnvU81,ME! - Live From Paris,me! - live from paris,False,False,10313677,1439
+2026-12-25,2026-12-26T13:17:39Z,4YrpqEBNuz7IMsZtUP6bNQ,Anti-Hero - Jayda G Remix,anti-hero - jayda g remix,False,False,9892940,780
+2026-12-25,2026-12-26T13:17:39Z,0E3Vtmgzk067KASoo0HwzV,Opalite - BUNT. Remix,opalite - bunt. remix,False,False,9809710,7197
+2026-12-25,2026-12-26T13:17:39Z,3lm4L3pPL32PFy74dR17OR,Enchanted - Live/2011,enchanted - live/2011,False,False,9515174,1023
+2026-12-25,2026-12-26T13:17:39Z,7GZ3KDorsc1yWndEtzGTjf,White Christmas,white christmas,False,False,9473355,48641
+2026-12-25,2026-12-26T13:17:39Z,6ZwVl8oPsraGB177TNEzaX,"I Knew It, I Knew You - Piano Version (From ""Toy Story 5"")","i knew it, i knew you - piano version (from ""toy story 5"")",False,False,9140370,14819
+2026-12-25,2026-12-26T13:17:39Z,6SYwJcqaltK2WFRmD1unUV,Delicate - Sawyr And Ryan Tedder Mix,delicate - sawyr and ryan tedder mix,False,False,9051338,799
+2026-12-25,2026-12-26T13:17:39Z,1cJkUN5LAotktryx2nPCr7,Silent Night,silent night,False,False,8986749,44323
+2026-12-25,2026-12-26T13:17:39Z,0hFF0aqyjDwDh6SQwRbTyx,I Can Do It With a Broken Heart - Dombresky Remix,i can do it with a broken heart - dombresky remix,False,False,8810449,2381
+2026-12-25,2026-12-26T13:17:39Z,0xUHUmWSil967FF5yqDHqi,Long Live,long live,False,False,8752310,3223
+2026-12-25,2026-12-26T13:17:39Z,4KB3zBArZ1rHRExilzycaV,I Want You Back - Live/2011,i want you back - live/2011,False,False,8450758,1922
+2026-12-25,2026-12-26T13:17:39Z,72GIZuUXo14oyrS0si3Rgc,The Story Of Us - Live,the story of us - live,False,False,8437230,827
+2026-12-25,2026-12-26T13:17:39Z,7yndkPYP6YQQLBpPsizDfh,Mine - Live/2011,mine - live/2011,False,False,8212432,706
+2026-12-25,2026-12-26T13:17:39Z,7mFiEij8AXPUZB7aKLbUlQ,Mean - Live/2011,mean - live/2011,False,False,8169073,647
+2026-12-25,2026-12-26T13:17:39Z,6505MLhnqTDDg4tjoUz2Wp,Better Than Revenge - Live/2011,better than revenge - live/2011,False,False,8140426,922
+2026-12-25,2026-12-26T13:17:39Z,4DbI1rr4IQ2bc8nejy9ttd,Dear John - Live/2011,dear john - live/2011,False,False,7998663,974
+2026-12-25,2026-12-26T13:17:39Z,0Nw8hv79MLJa1yjtsEgz08,Ronan,ronan,False,False,7925532,809
+2026-12-25,2026-12-26T13:17:39Z,5t1wMjV9ldVDdYs4l7mG2g,Opalite - Ely Oaks Remix,opalite - ely oaks remix,False,False,7897240,5860
+2026-12-25,2026-12-26T13:17:39Z,5QkzyLUb4ggojNDp8G2OxX,Long Live - Live/2011,long live - live/2011,False,False,7837403,850
+2026-12-25,2026-12-26T13:17:39Z,6znB7YZhMJT2B83zfbiyLq,Haunted - Live/2011,haunted - live/2011,False,False,7750672,1078
+2026-12-25,2026-12-26T13:17:39Z,68QyrSzpnoU04AAhE5z8lj,Ours - Live/2011,ours - live/2011,False,False,7642343,579
+2026-12-25,2026-12-26T13:17:39Z,6hH37tyeRdyan1mAppmVor,Last Kiss - Live/2011,last kiss - live/2011,False,False,7616178,2353
+2026-12-25,2026-12-26T13:17:39Z,7JKwboSAWRHJI5U1XGTqS3,Big Star (with Taylor Swift) - Live,big star (with taylor swift) - live,False,True,7564584,1634
+2026-12-25,2026-12-26T13:17:39Z,3QFB14MOUf3imlyISNmrbT,Speak Now - Live/2011,speak now - live/2011,False,False,7236905,675
+2026-12-25,2026-12-26T13:17:39Z,2DF2sUvgHFKJ5TQGjm6n3T,The Life of a Showgirl (feat. Sabrina Carpenter) - Dressing Room Rehearsal Version,the life of a showgirl (feat. sabrina carpenter) - dressing room rehearsal version,False,False,6872074,2494
+2026-12-25,2026-12-26T13:17:39Z,4FoV729rw7IhoKlMZW5K5V,I Know Places - Voice Memo,i know places - voice memo,False,False,6513685,252
+2026-12-25,2026-12-26T13:17:39Z,2JHzTARFUispsjZHKhrxxO,Eldest Daughter - Now You’re Home Acoustic Version,eldest daughter - now you're home acoustic version,False,False,6324426,2919
+2026-12-25,2026-12-26T13:17:39Z,2PGIFYRG1XWsPqNG14hgD1,I Can Do It With a Broken Heart - Instrumental,i can do it with a broken heart - instrumental,False,False,5430283,586
+2026-12-25,2026-12-26T13:17:39Z,4e6QU4gpfZj9xxcK856RgG,Blank Space - Voice Memo,blank space - voice memo,False,False,5308886,215
+2026-12-25,2026-12-26T13:17:39Z,4XiypEn8iKbeP1TbTqdfk5,Anti-Hero - Roosevelt Remix,anti-hero - roosevelt remix,False,False,5042438,885
+2026-12-25,2026-12-26T13:17:39Z,4eTXfpHxhxVofrBUjAhPMg,I Wish You Would - Voice Memo,i wish you would - voice memo,False,False,5010061,196
+2026-12-25,2026-12-26T13:17:39Z,7kjSmkSo15pHlkb0mOQtfj,Lavender Haze - Tensnake Remix,lavender haze - tensnake remix,False,False,4901628,707
+2026-12-25,2026-12-26T13:17:39Z,5zOKuItOTZhRCGtPrDYmlj,"Macavity - From The Motion Picture Soundtrack ""Cats""","macavity - from the motion picture soundtrack ""cats""",False,False,4598124,798
+2026-12-25,2026-12-26T13:17:39Z,0ttGLmxI0mAkMblE6iRm2S,Opalite - Chris Lake Remix,opalite - chris lake remix,False,False,4488827,3305
+2026-12-25,2026-12-26T13:17:39Z,23NnOJGyMrD7k3NaGDX0bb,"I Knew It, I Knew You - Acoustic Version (From ""Toy Story 5"")","i knew it, i knew you - acoustic version (from ""toy story 5"")",False,False,4171928,3349
+2026-12-25,2026-12-26T13:17:39Z,0ThxqUZ9PwS6n0UT5i1XH6,Lavender Haze - Jungle Remix,lavender haze - jungle remix,False,False,3265051,444
+2026-12-25,2026-12-26T13:17:39Z,1alAo6dYalSx8yZUn17JxF,Christmas Tree Farm - Recorded Live at the 2019 iHeartRadio Jingle Ball,christmas tree farm - recorded live at the 2019 iheartradio jingle ball,False,False,3242146,15479
+2026-12-25,2026-12-26T13:17:39Z,4RBKAqJ3qyvvriDG0s9IJ3,Love Story - Live From Clear Channel Stripped 2008,love story - live from clear channel stripped 2008,False,False,3091383,618
+2026-12-25,2026-12-26T13:17:39Z,4aBW31cmkA7BLColUsMEeZ,Beautiful Eyes - Live From Clear Channel Stripped 2008,beautiful eyes - live from clear channel stripped 2008,False,False,2780259,564
+2026-12-25,2026-12-26T13:17:39Z,4VbErhGDMTnvPAnt5z70DL,You're Not Sorry - CSI Remix,you're not sorry - csi remix,False,False,2633720,307
+2026-12-25,2026-12-26T13:17:39Z,3r9fAceWmaDFvbNiTnFiLr,Elizabeth Taylor - Track by Track,elizabeth taylor - track by track,False,False,2385953,226
+2026-12-25,2026-12-26T13:17:39Z,3vM04liQIPwzatRCDvWvba,The Last Time - Karaoke Version,the last time - karaoke version,False,False,2278541,1412
+2026-12-25,2026-12-26T13:17:39Z,7pM01Cfj8vt7z3qI2TveNT,Fortnight (feat. Post Malone) - Cults Remix,fortnight (feat. post malone) - cults remix,False,False,2238964,263
+2026-12-25,2026-12-26T13:17:39Z,2a5MkKmuigi8mqJNzGpRQv,Patient Zero - Acoustic Version,patient zero - acoustic version,False,False,1966528,8963
+2026-12-25,2026-12-26T13:17:39Z,5g7RMU3cV7zXWH244BLe7G,Fearless - Live From Clear Channel Stripped 2008,fearless - live from clear channel stripped 2008,False,False,1913263,339
+2026-12-25,2026-12-26T13:17:39Z,5k9RjjuYyOMCLL81U8FaHT,The Fate of Ophelia - Track by Track,the fate of ophelia - track by track,False,False,1909250,157
+2026-12-25,2026-12-26T13:17:39Z,021C3nvL4td0oFnURYbyCm,Patient Zero - Piano Version,patient zero - piano version,False,False,1796350,7752
+2026-12-25,2026-12-26T13:17:39Z,5SkuikJwvwfEvNyCepGkq3,Opalite - Track by Track,opalite - track by track,False,False,1593966,185
+2026-12-25,2026-12-26T13:17:39Z,2NGGvVcfb2m2NbVaXHC3gb,Father Figure - Track by Track,father figure - track by track,False,False,1501329,117
+2026-12-25,2026-12-26T13:17:39Z,0ISHfeb30gj4CSWUZYuesj,Cruel Summer - LP Giobbi Remix - Extended Version,cruel summer - lp giobbi remix - extended version,False,False,1461381,482
+2026-12-25,2026-12-26T13:17:39Z,4i0M7glXqIIRKPwbLtpExi,Love Story - J Stax Radio Mix,love story - j stax radio mix,False,False,1424503,40
+2026-12-25,2026-12-26T13:17:39Z,0wAvTNz81YTUhLFWuWJSAV,Eldest Daughter - Track by Track,eldest daughter - track by track,False,False,1391385,113
+2026-12-25,2026-12-26T13:17:39Z,6NUy8xajng5zMSGJRKniAG,Ruin The Friendship - Track by Track,ruin the friendship - track by track,False,False,1294224,132
+2026-12-25,2026-12-26T13:17:39Z,6FJemhBlVTGTCgrrrLam3D,Actually Romantic - Track by Track,actually romantic - track by track,False,False,1272300,110
+2026-12-25,2026-12-26T13:17:39Z,7vf4GBEJmv0uXojpr5qPMX,Opalite - Official Music Video Extended Version Part 1,opalite - official music video extended version part 1,False,False,1268763,176
+2026-12-25,2026-12-26T13:17:39Z,5yrrh7VYFMCNjUOIMzGNp5,Wi$h Li$t - Track by Track,wi$h li$t - track by track,False,False,1267627,133
+2026-12-25,2026-12-26T13:17:39Z,4MbHDiHQjhmoVAV75G04Ql,Untouchable - Live From Clear Channel Stripped 2008,untouchable - live from clear channel stripped 2008,False,False,1252161,290
+2026-12-25,2026-12-26T13:17:39Z,6JNM6pLKbXMGG2opeExCb2,CANCELLED! - Track by Track,cancelled! - track by track,False,False,1195882,122
+2026-12-25,2026-12-26T13:17:39Z,7EWLNUpx0QWUCYfmBJS9qb,Opalite - Official Music Video Extended Version Part 2,opalite - official music video extended version part 2,False,False,1175150,186
+2026-12-25,2026-12-26T13:17:39Z,5EwypOO9NEI7MvjPOYZtWk,Honey - Track by Track,honey - track by track,False,False,1158687,110
+2026-12-25,2026-12-26T13:17:39Z,4DjevQhsPWULcondN4mRh5,Teardrops On My Guitar - Live From Clear Channel Stripped 2008,teardrops on my guitar - live from clear channel stripped 2008,False,False,1141049,220
+2026-12-25,2026-12-26T13:17:39Z,5a9hUL6ZuiagZhazwrtwHF,Should've Said No - Live From Clear Channel Stripped 2008,should've said no - live from clear channel stripped 2008,False,False,1129019,183
+2026-12-25,2026-12-26T13:17:39Z,7EvU9pRoJ9Xs7anx0P7tEc,Picture To Burn - Live From Clear Channel Stripped 2008,picture to burn - live from clear channel stripped 2008,False,False,1110159,199
+2026-12-25,2026-12-26T13:17:39Z,42TAweWJJ9YlQ47T5nesu5,The Life of a Showgirl - Track by Track,the life of a showgirl - track by track,False,False,1094630,108
+2026-12-25,2026-12-26T13:17:39Z,1Qicm51crXMvUuH4SMjobT,Style - Karaoke Version,style - karaoke version,False,False,1039256,447
+2026-12-25,2026-12-26T13:17:39Z,20QSU9vg05qYSDVgOTAwPp,Wood - Track by Track,wood - track by track,False,False,1037518,
+2026-12-25,2026-12-26T13:17:39Z,2GZNZLMvT3gjCEPd6NNvvQ,Love Story - Instrumental with BGV,love story - instrumental with bgv,False,False,1015124,2758
+2026-12-25,2026-12-26T13:17:39Z,4twNUyTpLMPWokYmCdFDCH,...Ready For It? - Karaoke Version,...ready for it? - karaoke version,False,False,1014547,222
+2026-12-25,2026-12-26T13:17:39Z,6N6V2v89hS4N9ossON5f9R,Blank Space - Karaoke Version,blank space - karaoke version,False,False,1012348,628
